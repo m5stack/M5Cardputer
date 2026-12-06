@@ -51,7 +51,9 @@ void TCA8418KeyboardReader::begin()
 
 void TCA8418KeyboardReader::update()
 {
-    if (!_isr_flag) {
+    // A key event can arrive while the ISR flag is being cleared.
+    // INT stays low while key events are queued.
+    if (!_isr_flag && digitalRead(_interrupt_pin) != LOW) {
         return;
     }
 
