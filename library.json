@@ -1,5 +1,6 @@
 {
   "name": "M5Cardputer",
+  "license": "MIT",
   "description": "Library for M5Stack M5Cardputer and M5Cardputer-ADV Board",
   "keywords": "M5GFX,M5Stack,M5Cardputer,M5Cardputer-ADV",
   "authors": {
