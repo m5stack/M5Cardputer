@@ -31,7 +31,6 @@ void setup(void) {
     M5Cardputer.begin(cfg);
 
     M5Cardputer.Display.startWrite();
-    M5Cardputer.Display.setRotation(1);
     M5Cardputer.Display.setTextDatum(top_center);
     M5Cardputer.Display.setTextColor(WHITE);
     M5Cardputer.Display.setFont(&fonts::FreeSansBoldOblique12pt7b);

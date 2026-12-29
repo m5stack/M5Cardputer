@@ -22,7 +22,6 @@ String data = "> ";
 void setup() {
     auto cfg = M5.config();
     M5Cardputer.begin(cfg, true);
-    M5Cardputer.Display.setRotation(1);
     M5Cardputer.Display.setTextSize(0.5);
     M5Cardputer.Display.drawRect(0, 0, M5Cardputer.Display.width(),
                                  M5Cardputer.Display.height() - 28, GREEN);
@@ -51,7 +50,7 @@ void loop() {
                 data += i;
             }
 
-            if (status.del) {
+            if (status.backspace) {
                 data.remove(data.length() - 1);
             }
 
