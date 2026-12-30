@@ -50,7 +50,7 @@ void loop() {
                 data += i;
             }
 
-            if (status.backspace) {
+            if (status.backspace && data.length() > 2) {
                 data.remove(data.length() - 1);
             }
 
