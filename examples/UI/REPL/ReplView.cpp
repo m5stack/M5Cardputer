@@ -153,7 +153,7 @@ void ReplView::update_keyboard_input()
                 return;
             }
 
-            if (status.del) {
+            if (status.backspace) {
                 handle_backspace();
                 return;
             }

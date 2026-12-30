@@ -40,7 +40,6 @@ void println_log(const char *str);
 
 void setup() {
     M5Cardputer.begin();
-    M5Cardputer.Display.setRotation(1);
     canvas.setColorDepth(1);  // mono color
     canvas.createSprite(M5Cardputer.Display.width(),
                         M5Cardputer.Display.height());

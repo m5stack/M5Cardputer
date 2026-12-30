@@ -17,7 +17,6 @@
 void setup() {
     auto cfg = M5.config();
     M5Cardputer.begin(cfg);
-    M5Cardputer.Display.setRotation(1);
     M5Cardputer.Display.setTextColor(GREEN);
     M5Cardputer.Display.setTextDatum(middle_center);
     M5Cardputer.Display.setTextFont(&fonts::Orbitron_Light_32);

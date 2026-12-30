@@ -49,7 +49,6 @@ void setup() {
 
     auto cfg = M5.config();
     M5Cardputer.begin(cfg, true);
-    M5Cardputer.Display.setRotation(1);
     M5Cardputer.Display.setTextSize(1);  // Set text size
 
     // Connect to WiFi
@@ -139,7 +138,7 @@ void loop() {
                 cursorY = M5Cardputer.Display.getCursorY();
             }
 
-            if (status.del && commandBuffer.length() > 2) {
+            if (status.backspace && commandBuffer.length() > 2) {
                 commandBuffer.remove(commandBuffer.length() - 1);
                 M5Cardputer.Display.setCursor(
                     M5Cardputer.Display.getCursorX() - 6,
@@ -232,7 +231,7 @@ void waitForInput(String& input) {
         if (M5Cardputer.Keyboard.isChange()) {
             Keyboard_Class::KeysState status = M5Cardputer.Keyboard.keysState();
 
-            if (status.del && currentInput.length() > 0) {
+            if (status.backspace && currentInput.length() > 0) {
                 // Handle backspace key
                 currentInput.remove(currentInput.length() - 1);
                 M5Cardputer.Display.setCursor(
